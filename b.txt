@@ -1,0 +1,12 @@
+Git add 
+Git init
+git status
+git commit 
+git clone <master branch / child branch>
+git branch 
+git check 
+git config --global user.email "mylo@gmail.com"
+git config --global user.name "mylo"
+cat ~/. 
+git commit -m "commit msg"
+git tag 
